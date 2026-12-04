@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    {% load static %}
+    <title>Student List</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <h1>Classroom Student List</h1>
+
+    {% if students %}
+        {% for student in students %}
+            <div class="student">
+                <h3>{{ student.name }}</h3>
+                <p>Grade: {{ student.grade }}</p>
+
+                {% if student.passed %}
+                    <p class="passed">Passed</p>
+                {% else %}
+                    <p class="failed">Failed</p>
+                {% endif %}
+            </div>
+        {% endfor %}
+    {% else %}
+        <h3>No students found.</h3>
+    {% endif %}
+
+</body>
+</html>
