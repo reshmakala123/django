@@ -3,20 +3,15 @@
 __pycache__/
 *.py[cod]
 
-# Virtual Environment
-venv/
-env/
+
 
 # Django
 *.log
 db.sqlite3
 media/
 
-# Environment files
-.env
 
 # VS Code
 .vscode/
 
-# PyCharm
-.idea/
+
