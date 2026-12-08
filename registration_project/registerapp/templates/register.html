@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <h3>{{ message }}</h3>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        Full Name:
+        {{ form.full_name }}
+        {{ form.full_name.errors }}
+        <br><br>
+
+        Email:
+        {{ form.email }}
+        {{ form.email.errors }}
+        <br><br>
+
+        Password:
+        {{ form.password }}
+        {{ form.password.errors }}
+        <br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</body>
+</html>
