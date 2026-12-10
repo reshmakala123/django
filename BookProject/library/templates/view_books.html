@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book List</title>
+</head>
+<body>
+
+    <h2>All Books</h2>
+
+    {% for book in books %}
+        <p>Title: {{ book.title }}</p>
+        <p>Author: {{ book.author }}</p>
+        <hr>
+    {% empty %}
+        <p>No books available.</p>
+    {% endfor %}
+
+</body>
+</html>
